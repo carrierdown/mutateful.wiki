@@ -2,5 +2,5 @@
 
 ## Commands
 
-[Arpeggiate](/carrierdown/mutateful/wiki/Arpeggiate)
-[Crop](/carrierdown/mutateful/wiki/Crop)
+- [Arpeggiate](/carrierdown/mutateful/wiki/Arpeggiate)
+- [Crop](/carrierdown/mutateful/wiki/Crop)
