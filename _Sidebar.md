@@ -1,3 +1,3 @@
 ## Commands
 
-Arpeggiate
+[Arpeggiate](/carrierdown/mutateful/wiki/Arpeggiate)
