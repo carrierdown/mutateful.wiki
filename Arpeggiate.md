@@ -1,5 +1,3 @@
-# Arpeggiate
-
 Arpeggiates the given clip using another clip, or itself.
 
 ## Parameters
