@@ -1,3 +1,3 @@
 Welcome to the mutateful wiki!
 
-I'm planning on documenting mutateful on this wiki.
+I aim to document all the mutateful commands here. Any contributions, fixes or improvements are very welcome!
