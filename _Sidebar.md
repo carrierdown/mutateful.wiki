@@ -4,3 +4,4 @@
 
 - [Arpeggiate](/carrierdown/mutateful/wiki/Arpeggiate)
 - [Crop](/carrierdown/mutateful/wiki/Crop)
+- [Interleave](/carrierdown/mutateful/wiki/Interleave)
