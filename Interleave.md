@@ -15,6 +15,6 @@ Name | Description
 ## Aliases
 
 - il
-- ilev (short for interleave -mode event)
+- ilev (short for `interleave -mode event`)
 
 ## Examples
