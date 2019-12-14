@@ -12,10 +12,6 @@ As a first step towards creating a GUI-based version of mutateful, a central rep
 
 Opens up this app to a much larger user base and might prove easier to maintain as well (e.g. might not need sadam externals for UDP anymore).
 
-## Powerful meta commands like loop
-
-I have plans for a concept of meta commands which will act upon a formula as a whole. The first example of this will be the loop command, which will make it possible to specify gradual changes to a formula over the course of a given amount of loop iterations.
-
 ## GUI version
 
 The GUI version is planned sometime in the future, it's probably a few years away given the limited amount of time I have for this project.
