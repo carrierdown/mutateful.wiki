@@ -6,5 +6,6 @@
 
 - [Arpeggiate](/carrierdown/mutateful/wiki/Arpeggiate)
 - [Crop](/carrierdown/mutateful/wiki/Crop)
+- [Filter](/carrierdown/mutateful/wiki/Filter)
 - [Interleave](/carrierdown/mutateful/wiki/Interleave)
 - [Ratchet](/carrierdown/mutateful/wiki/Ratchet)
