@@ -8,10 +8,6 @@ Aliases for parameters are listed in *italic*.
 | ‑duration <Number: **1/64**> | The minimum duration of notes to be kept in the clip (default 1/64). |
 | ‑invert       | If specified, notes longer than the specified length are removed. |
 
-## Aliases
-
-- filter
-
 ## Examples
 
 `=a1 filter -duration 1/8`
