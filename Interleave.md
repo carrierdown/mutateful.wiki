@@ -18,3 +18,19 @@ Name | Description
 - ilev (short for `interleave -mode event`)
 
 ## Examples
+
+`=a1 b1 il -chunkchords`
+
+This command interleaves the chords in clips `a1` and `b1`, keeping each chord intact.
+
+`=a1 b1 ilev -repeats 1 2`
+
+This command interleaves the note events in clips `a1` and `b1`, repeating odd occurrences once and even occurrences twice.
+
+`=a1 b1 interleave -mode Time -ranges 1/16`
+
+This command interleaves clips `a1` and `b1` in time mode, first slicing both clips at 1/16 intervals before interleaving the resulting slices.
+
+`=a1 b1 il -skip`
+
+This command interleaves clips `a1` and `b1` using the skip option, producing a pattern where every other note from each clip is skipped.
