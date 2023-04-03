@@ -1,7 +1,7 @@
 Combines notes from two or more clips in an interleaved fashion.
 
 ## Parameters
-Aliases for parameters are listed in *italic*.
+Aliases for parameters are listed in *italic*. Default values are **bold**.
 
 Name | Description
 --- | ---
@@ -27,7 +27,7 @@ This command interleaves the chords in clips `a1` and `b1`, keeping each chord i
 
 This command interleaves the note events in clips `a1` and `b1`, repeating odd occurrences once and even occurrences twice.
 
-`=a1 b1 interleave -mode Time -ranges 1/16`
+`=a1 b1 interleave -ranges 1/16`
 
 This command interleaves clips `a1` and `b1` in time mode, first slicing both clips at 1/16 intervals before interleaving the resulting slices.
 
