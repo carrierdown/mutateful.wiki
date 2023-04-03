@@ -8,4 +8,5 @@
 - [Crop](/carrierdown/mutateful/wiki/Crop)
 - [Filter](/carrierdown/mutateful/wiki/Filter)
 - [Interleave](/carrierdown/mutateful/wiki/Interleave)
+- [Legato](/carrierdown/mutateful/wiki/Legato)
 - [Ratchet](/carrierdown/mutateful/wiki/Ratchet)
