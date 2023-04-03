@@ -19,3 +19,19 @@ Name | Description
 
 ## Examples
 
+`=a1 rat 1 4 6`
+
+This command applies ratcheting to clip `a1`, with a cycle of 1, 4, and 6 retriggers for each consecutive note.
+
+`=a1 rat 3 -by b1 -mode Velocity -autoscale`
+
+This command applies ratcheting to clip `a1` based on the velocity values in clip `b1`, with autoscaling enabled to adjust the ratchet amount to the range of velocities in `b1`.
+
+`=a1 rat 2 -by b1 -mode Pitch -shape EaseInOut -strength 0.5`
+
+This command applies ratcheting to clip `a1` based on the pitch values in clip `b1`, using the EaseInOut shape with a strength of 0.5.
+
+`=a1 rat 4 -by b1 -mode Velocity -autoscale -velocitytostrength`
+
+This command applies ratcheting to clip `a1` based on the velocity values in clip `b1`, with autoscaling enabled and the velocity of notes in `b1` controlling the strength parameter dynamically.
+
