@@ -19,7 +19,7 @@ Name | Description
 
 ## Examples
 
-`=a1 rat 1 4 6`
+`=a1 ratchet 1 4 6`
 
 This command applies ratcheting to clip `a1`, with a cycle of 1, 4, and 6 retriggers for each consecutive note.
 
