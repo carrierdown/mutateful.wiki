@@ -1,5 +1,3 @@
-# Filter
-
 Filters out notes shorter than the length specified (default 1/64). If -invert is specified, notes longer than the specified length are removed.
 
 ## Parameters
